@@ -1,0 +1,124 @@
+.page  { max-width: 980px; }
+.pageHeader { margin-bottom: 24px; }
+.title    { font-size: 22px; font-weight: 800; letter-spacing: -0.5px; }
+.subtitle { font-size: 13px; color: var(--text-muted); margin-top: 3px; }
+
+.uploadCard { margin-bottom: 18px; }
+
+.dropzone {
+  border: 1.5px dashed var(--border); border-radius: var(--radius);
+  padding: 32px 24px; text-align: center; cursor: pointer;
+  color: var(--text-muted); font-size: 13px;
+  display: flex; flex-direction: column; align-items: center; gap: 10px;
+  transition: border-color var(--transition), background var(--transition), color var(--transition);
+  margin-bottom: 14px;
+}
+.dropzone:hover, .active { border-color: var(--accent); background: var(--accent-dim); color: var(--accent); }
+.dropIcon { font-size: 24px; }
+.fileName { font-weight: 700; color: var(--text); font-size: 13px; }
+.fileSize { font-size: 11px; color: var(--text-muted); }
+
+/* Validation */
+.validatingNote {
+  font-size: 12px; color: var(--text-muted); margin-bottom: 12px;
+}
+
+.validationBox {
+  background: var(--surface-2); border: 1px solid var(--border);
+  border-radius: var(--radius-sm); padding: 12px 14px; margin-bottom: 14px;
+}
+.validationHeader {
+  display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px;
+}
+.validationOk   { font-size: 12px; font-weight: 700; color: var(--accent); }
+.validationMeta { font-size: 11px; color: var(--text-muted); }
+
+.warningList { list-style: none; display: flex; flex-direction: column; gap: 5px; margin-bottom: 10px; }
+.warningItem { font-size: 12px; color: #FCD34D; display: flex; align-items: flex-start; gap: 7px; line-height: 1.5; }
+.warningIcon { flex-shrink: 0; margin-top: 1px; }
+
+.missingCols  { margin-top: 8px; }
+.missingTitle { font-size: 11px; font-weight: 600; color: var(--text-muted); margin-bottom: 7px; text-transform: uppercase; letter-spacing: 0.05em; }
+.colTags      { display: flex; flex-wrap: wrap; gap: 5px; }
+.colTagMissing {
+  font-size: 11px; font-weight: 600; padding: 2px 8px; border-radius: 999px;
+  background: rgba(249,115,22,0.1); color: #F97316; border: 1px solid rgba(249,115,22,0.2);
+}
+
+.runBtn {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: var(--accent); color: #111318; border: none;
+  padding: 10px 22px; border-radius: var(--radius-sm);
+  font-size: 13px; font-weight: 700;
+  transition: background var(--transition), transform var(--transition);
+}
+.runBtn:hover:not(:disabled) { background: var(--accent-hover); transform: translateY(-1px); }
+.runBtn:active { transform: translateY(0); }
+.runBtn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 18px 0; }
+@media (max-width: 700px) { .tiles { grid-template-columns: 1fr 1fr; } }
+
+.tableActions { display: flex; justify-content: flex-end; margin-bottom: 10px; }
+.dlBtn {
+  display: inline-flex; align-items: center; gap: 7px;
+  background: transparent; color: var(--accent);
+  border: 1px solid rgba(45,212,191,0.25);
+  padding: 7px 14px; border-radius: var(--radius-sm);
+  font-size: 12px; font-weight: 600;
+  transition: background var(--transition), border-color var(--transition);
+}
+.dlBtn:hover { background: var(--accent-dim); border-color: var(--accent); }
+
+.tableCard  { overflow: hidden; }
+.tableWrap  { overflow-x: auto; max-height: 480px; overflow-y: auto; }
+.table { border-collapse: collapse; font-size: 12px; white-space: nowrap; width: 100%; }
+.table th { background: var(--surface-2); padding: 9px 14px; text-align: left; font-weight: 600; color: var(--text-muted); border-bottom: 1px solid var(--border); position: sticky; top: 0; font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; }
+.table td  { padding: 7px 14px; border-bottom: 1px solid var(--border); color: var(--text); }
+.table tr:hover td { background: var(--surface-2); }
+.truncNote { font-size: 12px; color: var(--text-subtle); padding: 10px 14px; background: var(--surface-2); border-top: 1px solid var(--border); }
+
+/* ── Highest-risk table ── */
+.atRiskSection { margin: 24px 0; }
+.atRiskHeader  { margin-bottom: 14px; }
+.atRiskTitle   { font-size: 15px; font-weight: 700; color: var(--text); }
+.atRiskSub     { font-size: 12px; color: var(--text-muted); margin-top: 3px; }
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.riskTable { width: 100%; border-collapse: collapse; }
+.riskTable th {
+  font-size: 11px; font-weight: 600; color: var(--text-muted);
+  text-transform: uppercase; letter-spacing: 0.06em;
+  padding: 8px 14px; border-bottom: 1px solid var(--border); text-align: left;
+}
+.riskTable td { padding: 13px 14px; border-bottom: 1px solid var(--border); vertical-align: middle; }
+.riskTable tr:last-child td { border-bottom: none; }
+.riskTable tr:hover td { background: var(--surface-2); }
+
+.customerName { font-weight: 700; font-size: 13px; color: var(--text); }
+.planBadge {
+  font-size: 11px; color: var(--text-muted);
+  background: var(--surface-2); border: 1px solid var(--border);
+  padding: 2px 8px; border-radius: 999px; font-weight: 500;
+}
+.dash        { color: var(--text-subtle); }
+.monthlyVal  { font-size: 13px; font-weight: 600; color: var(--text); font-variant-numeric: tabular-nums; }
+.riskBarWrap { display: flex; align-items: center; gap: 10px; }
+.riskBarTrack{ width: 80px; height: 5px; background: var(--surface-3); border-radius: 99px; overflow: hidden; flex-shrink: 0; }
+.riskBarFill { height: 100%; border-radius: 99px; transition: width 0.5s ease; }
+.riskPct     { font-size: 12px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.mainReason  { font-size: 12px; color: var(--text-muted); }
+.reachBtn {
+  padding: 5px 14px;
+  background: var(--surface-2); border: 1px solid var(--border);
+  color: var(--text); border-radius: var(--radius-sm);
+  font-size: 12px; font-weight: 600;
+  transition: border-color var(--transition), color var(--transition), background var(--transition);
+  white-space: nowrap;
+}
+.reachBtn:hover { border-color: var(--accent); color: var(--accent); background: var(--accent-dim); }

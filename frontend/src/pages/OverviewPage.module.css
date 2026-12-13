@@ -1,0 +1,197 @@
+.page { max-width: 1100px; }
+
+/* ── Header ── */
+.header { margin-bottom: 24px; }
+.headerRow { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.title { font-size: 26px; font-weight: 800; letter-spacing: -0.6px; color: var(--text); }
+.subtitle { font-size: 13px; color: var(--text-muted); margin-top: 3px; }
+
+.exportBtn {
+  display: inline-flex; align-items: center; gap: 7px;
+  background: var(--accent); color: #111318; border: none;
+  padding: 9px 18px; border-radius: var(--radius-sm);
+  font-size: 13px; font-weight: 700; white-space: nowrap;
+  transition: background var(--transition), transform var(--transition);
+  flex-shrink: 0;
+}
+.exportBtn:hover { background: var(--accent-hover); transform: translateY(-1px); }
+
+/* ── Dataset banner ── */
+.datasetBanner {
+  display: flex; align-items: center; gap: 10px;
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius-sm); padding: 10px 14px;
+  margin-bottom: 20px; flex-wrap: wrap;
+}
+.datasetIcon { font-size: 14px; color: var(--accent); flex-shrink: 0; }
+.datasetText { font-size: 12px; color: var(--text-muted); flex: 1; }
+.datasetText strong { color: var(--text); font-weight: 600; }
+.datasetDate { font-size: 11px; color: var(--text-subtle); white-space: nowrap; margin-left: auto; }
+
+/* ── KPI tiles ── */
+.kpiRow {
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px;
+  margin-bottom: 20px;
+}
+@media (max-width: 800px) { .kpiRow { grid-template-columns: 1fr 1fr; } }
+
+.kpiCard {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+  transition: border-color var(--transition);
+}
+.kpiCard:hover { border-color: var(--border-hover); }
+
+.kpiLabel { font-size: 11px; color: var(--text-muted); font-weight: 500; margin-bottom: 8px; }
+.kpiValue { font-size: 28px; font-weight: 800; letter-spacing: -0.8px; color: var(--text); line-height: 1; margin-bottom: 5px; }
+.kpiDelta { font-size: 11px; font-weight: 600; }
+.kpiSub   { font-size: 11px; color: var(--text-muted); }
+.up   { color: var(--danger); }
+.down { color: var(--safe); }
+.neutral { color: var(--text-muted); }
+
+/* ── Middle row ── */
+.midRow {
+  display: grid; grid-template-columns: 1fr 400px; gap: 14px;
+  margin-bottom: 20px;
+}
+@media (max-width: 900px) { .midRow { grid-template-columns: 1fr; } }
+
+/* Churn drivers */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px 22px;
+}
+.cardTitle { font-size: 14px; font-weight: 700; color: var(--text); margin-bottom: 18px; }
+
+.driverRow  { margin-bottom: 13px; }
+.driverTop  { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 5px; }
+.driverName { font-size: 13px; color: var(--text); font-weight: 500; }
+.driverPct  { font-size: 12px; color: var(--text-muted); font-weight: 600; font-variant-numeric: tabular-nums; }
+
+.barTrack {
+  height: 4px; background: var(--surface-3); border-radius: 99px; overflow: hidden;
+}
+.barFill {
+  height: 100%; border-radius: 99px;
+  background: linear-gradient(90deg, var(--accent) 0%, var(--accent-hover) 100%);
+  transition: width 0.6s ease;
+}
+
+/* Inline predict panel */
+.predictCard {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.predictBody {
+  display: grid; grid-template-columns: 1fr 140px; gap: 16px; align-items: start;
+}
+
+.fieldLabel {
+  display: block; font-size: 11px; font-weight: 600;
+  color: var(--text-muted); margin-bottom: 5px; letter-spacing: 0.03em;
+}
+.fieldWrap { margin-bottom: 12px; }
+
+.input, .select {
+  width: 100%; padding: 7px 10px;
+  background: var(--surface-2); border: 1px solid var(--border);
+  border-radius: var(--radius-sm); font-size: 13px; color: var(--text);
+  transition: border-color var(--transition), box-shadow var(--transition);
+  appearance: none;
+}
+.input:focus, .select:focus {
+  outline: none; border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-dim);
+}
+.select option { background: var(--surface-2); }
+
+.predictBtn {
+  width: 100%; padding: 10px;
+  background: var(--accent); color: #111318;
+  border: none; border-radius: var(--radius-sm);
+  font-size: 13px; font-weight: 700; margin-top: 4px;
+  transition: background var(--transition), transform var(--transition);
+}
+.predictBtn:hover:not(:disabled) { background: var(--accent-hover); transform: translateY(-1px); }
+.predictBtn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+/* Mini gauge */
+.gaugeWrap {
+  display: flex; flex-direction: column; align-items: center; gap: 8px; padding-top: 4px;
+}
+
+/* ── At-risk table ── */
+.tableSection { }
+.tableTitleRow {
+  margin-bottom: 14px;
+}
+.tableTitle    { font-size: 15px; font-weight: 700; color: var(--text); }
+.tableSubtitle { font-size: 12px; color: var(--text-muted); margin-top: 3px; }
+
+.riskTable { width: 100%; border-collapse: collapse; }
+.riskTable th {
+  font-size: 11px; font-weight: 600; color: var(--text-muted);
+  text-transform: uppercase; letter-spacing: 0.06em;
+  padding: 8px 14px; border-bottom: 1px solid var(--border);
+  text-align: left;
+}
+.riskTable td {
+  padding: 13px 14px; border-bottom: 1px solid var(--border);
+  vertical-align: middle;
+}
+.riskTable tr:last-child td { border-bottom: none; }
+.riskTable tr:hover td { background: var(--surface-2); }
+
+.customerName { font-weight: 700; font-size: 13px; color: var(--text); }
+.planBadge {
+  font-size: 11px; color: var(--text-muted);
+  background: var(--surface-2); border: 1px solid var(--border);
+  padding: 2px 8px; border-radius: 999px; font-weight: 500;
+}
+.monthlyVal { font-size: 13px; font-weight: 600; color: var(--text); font-variant-numeric: tabular-nums; }
+
+/* Risk bar in table */
+.riskBarWrap { display: flex; align-items: center; gap: 10px; }
+.riskBarTrack {
+  width: 80px; height: 5px; background: var(--surface-3); border-radius: 99px; overflow: hidden; flex-shrink: 0;
+}
+.riskBarFill  { height: 100%; border-radius: 99px; transition: width 0.5s ease; }
+.riskPct { font-size: 12px; font-weight: 700; font-variant-numeric: tabular-nums; }
+
+.mainReason { font-size: 12px; color: var(--text-muted); }
+
+.reachBtn {
+  padding: 5px 14px;
+  background: var(--surface-2); border: 1px solid var(--border);
+  color: var(--text); border-radius: var(--radius-sm);
+  font-size: 12px; font-weight: 600;
+  transition: border-color var(--transition), background var(--transition), color var(--transition);
+  white-space: nowrap;
+}
+.reachBtn:hover { border-color: var(--accent); color: var(--accent); background: var(--accent-dim); }
+
+/* No model state */
+.emptyState {
+  text-align: center; padding: 60px 20px; color: var(--text-muted);
+}
+.emptyTitle { font-size: 16px; font-weight: 700; color: var(--text); margin-bottom: 8px; }
+.emptyDesc  { font-size: 13px; margin-bottom: 20px; }
+.emptyBtn {
+  display: inline-flex; align-items: center; gap: 7px;
+  background: var(--accent); color: #111318; border: none;
+  padding: 10px 20px; border-radius: var(--radius-sm);
+  font-size: 13px; font-weight: 700;
+  transition: background var(--transition);
+}
+.emptyBtn:hover { background: var(--accent-hover); }

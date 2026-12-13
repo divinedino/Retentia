@@ -1,0 +1,95 @@
+.page  { max-width: 980px; }
+
+.pageHeader { margin-bottom: 28px; }
+.title      { font-size: 24px; font-weight: 800; letter-spacing: -0.5px; }
+.subtitle   { font-size: 13px; color: var(--text-muted); margin-top: 4px; }
+
+.formCard   { margin-bottom: 24px; }
+.cardTitle  { font-size: 13px; font-weight: 700; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 6px; }
+.formHint   { font-size: 12px; color: var(--text-subtle); margin-bottom: 22px; }
+
+.formGrid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin-bottom: 24px;
+}
+@media (max-width: 700px) { .formGrid { grid-template-columns: 1fr; } }
+
+.groupTitle {
+  font-size: 11px; font-weight: 700; color: var(--text-subtle);
+  text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 16px;
+  padding-bottom: 8px; border-bottom: 1px solid var(--border);
+}
+
+.fieldRow   { margin-bottom: 12px; }
+.fieldLabel {
+  display: block; font-size: 11px; font-weight: 600;
+  color: var(--text-muted); margin-bottom: 5px; letter-spacing: 0.03em;
+}
+
+.input, .select {
+  width: 100%; padding: 8px 11px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-size: 13px; color: var(--text);
+  transition: border-color var(--transition), box-shadow var(--transition);
+  appearance: none;
+}
+.input:focus, .select:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-glow);
+}
+.select option { background: var(--surface-2); }
+
+.predictBtn {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: var(--accent); color: #fff; border: none;
+  padding: 11px 24px; border-radius: var(--radius-sm);
+  font-size: 14px; font-weight: 700;
+  transition: background var(--transition), box-shadow var(--transition), transform var(--transition);
+  box-shadow: 0 0 20px var(--accent-glow);
+}
+.predictBtn:hover:not(:disabled) { background: var(--accent-hover); transform: translateY(-1px); }
+.predictBtn:active { transform: translateY(0); }
+.predictBtn:disabled { opacity: 0.5; cursor: not-allowed; box-shadow: none; }
+
+/* Result */
+.resultSection { margin-top: 8px; }
+.resultTitle { font-size: 18px; font-weight: 700; letter-spacing: -0.3px; margin-bottom: 20px; }
+
+.resultRow {
+  display: grid; grid-template-columns: 260px 1fr; gap: 16px; margin-bottom: 16px;
+}
+@media (max-width: 700px) { .resultRow { grid-template-columns: 1fr; } }
+
+.gaugeCard {
+  display: flex; flex-direction: column; align-items: center;
+  gap: 14px; padding: 28px 20px;
+}
+
+.riskBadge {
+  padding: 5px 14px; border-radius: 999px;
+  border: 1px solid; font-weight: 700; font-size: 13px;
+  letter-spacing: 0.02em;
+}
+
+.probText { font-size: 12px; color: var(--text-muted); font-variant-numeric: tabular-nums; }
+
+.verdictCard { }
+.shapTitle   { font-size: 13px; font-weight: 700; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.06em; margin: 18px 0 14px; }
+
+.shapDetails { margin-top: 8px; }
+.shapSummary {
+  font-size: 13px; font-weight: 600; color: var(--accent);
+  cursor: pointer; padding: 8px 0; list-style: none; user-select: none;
+}
+.shapSummary::-webkit-details-marker { display: none; }
+
+.shapTable   { border-collapse: collapse; width: 100%; font-size: 12px; }
+.shapTable th {
+  background: var(--surface-2); padding: 8px 14px;
+  text-align: left; font-weight: 600; color: var(--text-muted);
+  border-bottom: 1px solid var(--border);
+  font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em;
+}
+.shapTable td { padding: 7px 14px; border-bottom: 1px solid var(--border); color: var(--text); }
