@@ -4,11 +4,17 @@ Retentia is a customer churn analysis and prediction app with a React dashboard 
 
 ## Screenshots
 
+### Overview
+
 ![Retentia overview](docs/screenshots/overview.png)
 
-| Data workspace | Batch prediction |
-| --- | --- |
-| ![Data workspace](docs/screenshots/data-workspace.png) | ![Batch prediction](docs/screenshots/batch-prediction.png) |
+### Data workspace
+
+![Retentia data workspace](docs/screenshots/data-workspace.png)
+
+### Batch prediction
+
+![Retentia batch prediction](docs/screenshots/batch-prediction.png)
 
 ## Features
 
